@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aura Beans | Animated Experience</title>
+    <!-- We're keeping it simple and professional -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="loader">
+        <div class="spinner"></div>
+        <p id="loading-text">Loading...</p>
+    </div>
+
+    <!-- The 3D Coffee Sequences Canvas -->
+    <div class="canvas-container">
+        <canvas id="coffee-canvas"></canvas>
+    </div>
+
+    <!-- Text that pops up -->
+    <main id="content" class="hidden">
+        <div class="text-block" id="block1">
+            <h1 class="heading pop-up">Aura Beans</h1>
+            <p class="coffee-type pop-up delay-1">Premium Roast</p>
+        </div>
+        <div class="text-block" id="block2" style="display:none;">
+            <h1 class="heading pop-up">Freshly Brewed</h1>
+            <p class="coffee-type pop-up delay-1">Colombian Supremo</p>
+        </div>
+        <div class="text-block" id="block3" style="display:none;">
+            <h1 class="heading pop-up">Pure Perfection</h1>
+            <p class="coffee-type pop-up delay-1">Espresso Blend</p>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
